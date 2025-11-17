@@ -1,0 +1,11 @@
+import numpy as np
+grades=np.random.randint(80,100,size=(5,5))
+print("Generate grades of 5 student randomly!\n",grades)
+avg_sub=np.mean(grades,axis=0)
+print("Average of Subject is :",avg_sub)
+avg_stu=np.mean(grades,axis=1)
+print("Average of Student is :",avg_stu)
+max_sub=np.max(grades,axis=0)
+print("Max of Subject : ",max_sub)
+min_sub=np.min(grades,axis=1)
+print("Min grades of each student : ",min_sub)
